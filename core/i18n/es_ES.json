@@ -1,43 +1,41 @@
 {
-    "plugins\/songs\/desktop\/php\/songs.php": {
-        "401 - Accès non autorisé": "401 - Acceso no autorizado",
-        "Gestion": "Gestión",
-        "Ajouter": "Añadir",
-        "Mes sons": "Mis sonidos",
-        "Rechercher": "Buscar",
-        "Sauvegarder": "Guardar",
-        "Supprimer": "Borrar",
-        "Son": "Su",
-        "Général": "Principal",
-        "Nom du son": "Nombre del sonido",
-        "ID": "Identificación",
-        "Sons": "Suena",
-        "Envoyer": "Enviar"
-    },
-    "plugins\/songs\/desktop\/js\/songs.js": {
-        "Nom du sons ?": "Nombre de los sonidos?",
-        "Configuration du plugin": "Configuración del plugin",
-        "Envoyer": "Enviar",
-        "Son ajoutée": "Es añadido",
-        "Etês vous sur de vouloir supprimer ce son ?": "¿Seguro que quieres eliminar este sonido?"
-    },
     "plugins\/songs\/core\/ajax\/songs.ajax.php": {
         "401 - Accès non autorisé": "401 - Acceso no autorizado",
-        "Son inconnu : ": "Su desconocido:",
-        "Son inconnu. Vérifiez l\\'ID": "Es desconocido Verifica la identificación",
         "Aucun fichier trouvé. Vérifiez le paramètre PHP (post size limit)": "No se encontraron archivos. Verifique la configuración de PHP (límite de tamaño de publicación)",
-        "Le fichier est trop gros (maximum 50Mo)": "El archivo es demasiado grande (máximo 50 MB)",
+        "Aucune méthode correspondante à : ": "Ningún método correspondiente a:",
         "Impossible de sauvegarder le son": "No se puede guardar el sonido",
-        "Aucune méthode correspondante à : ": "Ningún método correspondiente a:"
+        "Le fichier est trop gros (maximum 50Mo)": "El archivo es demasiado grande (máximo 50 MB)",
+        "Son inconnu : ": "Su desconocido:",
+        "Son inconnu. Vérifiez l\\'ID": "Es desconocido Verifica la identificación"
     },
     "plugins\/songs\/core\/class\/songs.class.php": {
-        "Tag detécté dans le tts": "Etiqueta detectada en tts",
-        "Son trouvé path :": "Su camino encontrado:",
         "Erreur sur la récuperation des données : ": "Error en la recuperación de datos:",
+        "Le nom ne peut etre un nombre": "El nombre no puede ser un número",
         "Le nom ne peut etre vide": "El nombre no puede estar vacío",
-        "Le nom ne peut etre un nombre": "El nombre no puede ser un número"
+        "Le service Cloud doit utiliser HTTPS.": "El servicio en la nube debe utilizar HTTPS.",
+        "Son trouvé path :": "Su camino encontrado:",
+        "Tag detécté dans le tts": "Etiqueta detectada en tts"
     },
-    "info.json": {
-        "Plugin permettant d'ajouter des MP3 et d'avoir la voix Google pour les textes pour etre jouer par des plugins TTS (utilisant le TTS Jeedom)": "Complemento que permite agregar MP3 y tener Google Voice para que los textos sean reproducidos por complementos TTS (usando TTS Jeedom)"
+    "plugins\/songs\/desktop\/js\/songs.js": {
+        "Configuration du plugin": "Configuración del plugin",
+        "Envoyer": "Enviar",
+        "Etês vous sur de vouloir supprimer ce son ?": "¿Seguro que quieres eliminar este sonido?",
+        "Nom du sons ?": "Nombre de los sonidos?",
+        "Son ajoutée": "Es añadido"
+    },
+    "plugins\/songs\/desktop\/php\/songs.php": {
+        "401 - Accès non autorisé": "401 - Acceso no autorizado",
+        "Ajouter": "Añadir",
+        "Envoyer": "Enviar",
+        "Gestion": "Gestión",
+        "Général": "Principal",
+        "ID": "Identificación",
+        "Mes sons": "Mis sonidos",
+        "Nom du son": "Nombre del sonido",
+        "Rechercher": "Buscar",
+        "Sauvegarder": "Guardar",
+        "Son": "Su",
+        "Sons": "Suena",
+        "Supprimer": "Borrar"
     }
 }

@@ -1,43 +1,41 @@
 {
-    "plugins\/songs\/desktop\/php\/songs.php": {
-        "401 - Accès non autorisé": "401 - Nicht autorisierter Zugriff",
-        "Gestion": "Verwaltung",
-        "Ajouter": "Hinzufügen",
-        "Mes sons": "Meine Geräusche",
-        "Rechercher": "Suchen nach",
-        "Sauvegarder": "Speichern",
-        "Supprimer": "Löschen",
-        "Son": "Sein",
-        "Général": "Allgemein",
-        "Nom du son": "Soundname",
-        "ID": "Identifikation",
-        "Sons": "Klingt",
-        "Envoyer": "Senden"
-    },
-    "plugins\/songs\/desktop\/js\/songs.js": {
-        "Nom du sons ?": "Name der Geräusche?",
-        "Configuration du plugin": "Plugin Konfiguration",
-        "Envoyer": "Senden",
-        "Son ajoutée": "Es ist hinzugefügt",
-        "Etês vous sur de vouloir supprimer ce son ?": "Möchten Sie diesen Sound wirklich löschen?"
-    },
     "plugins\/songs\/core\/ajax\/songs.ajax.php": {
         "401 - Accès non autorisé": "401 - Nicht autorisierter Zugriff",
-        "Son inconnu : ": "Sein Unbekannter:",
-        "Son inconnu. Vérifiez l\\'ID": "Es ist unbekannt. Überprüfen Sie die ID",
         "Aucun fichier trouvé. Vérifiez le paramètre PHP (post size limit)": "Keine Dateien gefunden. Überprüfen Sie die PHP-Einstellung (Postgrößenbeschränkung)",
-        "Le fichier est trop gros (maximum 50Mo)": "Die Datei ist zu groß (maximal 50 MB)",
+        "Aucune méthode correspondante à : ": "Keine Methode entsprechend:",
         "Impossible de sauvegarder le son": "Ton kann nicht gespeichert werden",
-        "Aucune méthode correspondante à : ": "Keine Methode entsprechend:"
+        "Le fichier est trop gros (maximum 50Mo)": "Die Datei ist zu groß (maximal 50 MB)",
+        "Son inconnu : ": "Sein Unbekannter:",
+        "Son inconnu. Vérifiez l\\'ID": "Es ist unbekannt. Überprüfen Sie die ID"
     },
     "plugins\/songs\/core\/class\/songs.class.php": {
-        "Tag detécté dans le tts": "Tag in TTS erkannt",
-        "Son trouvé path :": "Sein gefundener Pfad:",
         "Erreur sur la récuperation des données : ": "Fehler bei der Datenwiederherstellung:",
+        "Le nom ne peut etre un nombre": "Name kann keine Nummer sein",
         "Le nom ne peut etre vide": "Der Name darf nicht leer sein",
-        "Le nom ne peut etre un nombre": "Name kann keine Nummer sein"
+        "Le service Cloud doit utiliser HTTPS.": "Der Cloud-Dienst muss HTTPS verwenden.",
+        "Son trouvé path :": "Sein gefundener Pfad:",
+        "Tag detécté dans le tts": "Tag in TTS erkannt"
     },
-    "info.json": {
-        "Plugin permettant d'ajouter des MP3 et d'avoir la voix Google pour les textes pour etre jouer par des plugins TTS (utilisant le TTS Jeedom)": "Plugin zum Hinzufügen von MP3 und zur Verwendung von Google Voice für Texte, die von TTS-Plugins abgespielt werden sollen (mit TTS Jeedom)"
+    "plugins\/songs\/desktop\/js\/songs.js": {
+        "Configuration du plugin": "Plugin Konfiguration",
+        "Envoyer": "Senden",
+        "Etês vous sur de vouloir supprimer ce son ?": "Möchten Sie diesen Sound wirklich löschen?",
+        "Nom du sons ?": "Name der Geräusche?",
+        "Son ajoutée": "Es ist hinzugefügt"
+    },
+    "plugins\/songs\/desktop\/php\/songs.php": {
+        "401 - Accès non autorisé": "401 - Nicht autorisierter Zugriff",
+        "Ajouter": "Hinzufügen",
+        "Envoyer": "Senden",
+        "Gestion": "Verwaltung",
+        "Général": "Allgemein",
+        "ID": "Identifikation",
+        "Mes sons": "Meine Geräusche",
+        "Nom du son": "Soundname",
+        "Rechercher": "Suchen nach",
+        "Sauvegarder": "Speichern",
+        "Son": "Sein",
+        "Sons": "Klingt",
+        "Supprimer": "Löschen"
     }
 }
