@@ -17,8 +17,8 @@
 	"hasOwnDeamon": false,
 	"hasTtsEngine": true,
 	"maxDependancyInstallTime": 0,
-	"changelog": "https://doc.jeedom.com/#language#/plugins/multimedia/songs/changelog",
-	"documentation": "https://doc.jeedom.com/#language#/plugins/multimedia/songs/",
+	"changelog": "https://doc.jeedom.com/plugins/multimedia/songs/#language#/changelog",
+	"documentation": "https://doc.jeedom.com/plugins/multimedia/songs/#language#/",
 	"language": [
 		"de_DE",
 		"en_US",
@@ -36,6 +36,6 @@
 		"mobile",
 		"v4"
 	],
-	"changelog_beta": "https://doc.jeedom.com/#language#/plugins/multimedia/songs/beta/changelog",
-	"documentation_beta": "https://doc.jeedom.com/#language#/plugins/multimedia/songs/beta"
+	"changelog_beta": "https://doc.jeedom.com/plugins/multimedia/songs/beta/#language#/changelog",
+	"documentation_beta": "https://doc.jeedom.com/plugins/multimedia/songs/beta/#language#/"
 }
