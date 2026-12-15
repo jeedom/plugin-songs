@@ -1,0 +1,23 @@
+{
+    " *(id étant l’identifiant du son créé précédemment)*.": " *(where id is the identifier of the sound created earlier)*.",
+    "**ID* : identifiant du son, il est conseillé de ne mettre ici que des lettres ou des chiffres. C'est cet identifiant qu'il faudra utiliser dans la demande TTS.": "**ID*: sound identifier; it is recommended that you use only letters or numbers here. This is the identifier you will need to use in the TTS request.",
+    "**Nom du son** : nom du son pour le retrouver facilement.": "**Sound Name**: Name the sound so you can find it easily.",
+    "**Sons** : Envoyer le son à jouer (l'extension du fichier doit être en ": "**Sounds**: Send the sound to play (the file extension must be ",
+    ", 50Mo maximum).": ", 50 MB maximum).",
+    ">**IMPORTANT**": ">**IMPORTANT**",
+    ">Pour rappel s'il n'y a pas d'information sur la mise à jour, c'est que celle-ci concerne uniquement de la mise à jour de documentation, de traduction ou de texte": ">As a reminder, if there is no information about the update, it means that the update only involves documentation, translations, or text changes.",
+    "Ajout de son": "Adding sound",
+    "Ajout du tag \"Compatibilité V4\"": "Added the \"V4 Compatibility\" tag",
+    "Ce plugin ne nécessite aucune configuration particulière.": "This plugin does not require any special configuration.",
+    "Ce plugin permet d'intercepter certaine demandes de TTS (passant par le TTS jeedom et uniquement celui-ci) et de le remplacer par le son de votre choix.": "This plugin allows you to intercept certain TTS requests (those routed through the Jeedom TTS service and only that one) and replace them with the sound of your choice.",
+    "Changelog Sons et TTS": "Changelog: Sounds and TTS",
+    "Configuration": "Setup",
+    "Correction de bugs": "Bug fixes",
+    "Il vous suffit dans Plugins → Multimedia → Sons de cliquer sur **Ajouter** puis :": "Simply go to Plugins → Multimedia → Sounds, click **Add**, and then:",
+    "Interdiction de mettre un nombre en nom de son": "Prohibition on using a number as a name",
+    "Plugin Sons": "Sound Plugin",
+    "Préparation pour jeedom 4.4": "Preparing for Jeedom 4.4",
+    "Une fois votre son ajouté, vous pouvez mettre dans le message TTS ": "Once you've added your audio, you can include it in the TTS message ",
+    "Utilisation": "Usage",
+    "[BETA] Possibilité d'utiliser le plugin pour du TTS (basé sur le service google, suite à la mise à jour du plugin cela se configure dans la cofniguration Jeedom). Attention limité à 2 nouveau TTS par jour.": "[BETA] You can use the plugin for TTS (based on Google's service; following the plugin update, this can be configured in the Jeedom settings). Please note: limited to 2 new TTS requests per day."
+}

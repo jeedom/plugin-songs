@@ -1,0 +1,23 @@
+{
+    " *(id étant l’identifiant du son créé précédemment)*.": " *(wobei „id“ die Kennung des zuvor erstellten Sounds ist)*.",
+    "**ID* : identifiant du son, il est conseillé de ne mettre ici que des lettres ou des chiffres. C'est cet identifiant qu'il faudra utiliser dans la demande TTS.": "**ID*: Kennung des Sounds; es wird empfohlen, hier nur Buchstaben oder Zahlen einzugeben. Diese Kennung muss in der TTS-Anfrage verwendet werden.",
+    "**Nom du son** : nom du son pour le retrouver facilement.": "**Name der Audiodatei**: Name der Audiodatei, damit man sie leicht wiederfinden kann.",
+    "**Sons** : Envoyer le son à jouer (l'extension du fichier doit être en ": "**Töne**: Den abzuspielenden Ton senden (die Dateiendung muss ",
+    ", 50Mo maximum).": "(maximal 50 MB).",
+    ">**IMPORTANT**": ">**WICHTIG**",
+    ">Pour rappel s'il n'y a pas d'information sur la mise à jour, c'est que celle-ci concerne uniquement de la mise à jour de documentation, de traduction ou de texte": ">Zur Erinnerung: Wenn keine Informationen zum Update vorhanden sind, bedeutet dies, dass es sich ausschließlich um eine Aktualisierung der Dokumentation, der Übersetzung oder des Textes handelt.",
+    "Ajout de son": "Ton hinzufügen",
+    "Ajout du tag \"Compatibilité V4\"": "Hinzufügen des Tags „V4-Kompatibilität“",
+    "Ce plugin ne nécessite aucune configuration particulière.": "Dieses Plugin erfordert keine besondere Konfiguration.",
+    "Ce plugin permet d'intercepter certaine demandes de TTS (passant par le TTS jeedom et uniquement celui-ci) et de le remplacer par le son de votre choix.": "Mit diesem Plugin können Sie bestimmte TTS-Anfragen (die über den Jeedom-TTS-Dienst laufen und ausschließlich über diesen) abfangen und durch eine Audiodatei Ihrer Wahl ersetzen.",
+    "Changelog Sons et TTS": "Änderungsprotokoll: Sounds und TTS",
+    "Configuration": "Konfiguration",
+    "Correction de bugs": "Fehlerbehebung",
+    "Il vous suffit dans Plugins → Multimedia → Sons de cliquer sur **Ajouter** puis :": "Gehen Sie einfach unter „Plugins“ → „Multimedia“ → „Sounds“ auf **Hinzufügen** und dann:",
+    "Interdiction de mettre un nombre en nom de son": "Verbot, eine Zahl als Namen zu verwenden",
+    "Plugin Sons": "Sound-Plugin",
+    "Préparation pour jeedom 4.4": "Vorbereitung auf Jeedom 4.4",
+    "Une fois votre son ajouté, vous pouvez mettre dans le message TTS ": "Sobald Sie Ihren Ton hinzugefügt haben, können Sie ihn in die TTS-Nachricht einfügen ",
+    "Utilisation": "Verwendung",
+    "[BETA] Possibilité d'utiliser le plugin pour du TTS (basé sur le service google, suite à la mise à jour du plugin cela se configure dans la cofniguration Jeedom). Attention limité à 2 nouveau TTS par jour.": "[BETA] Möglichkeit, das Plugin für TTS zu nutzen (basierend auf dem Google-Dienst; nach dem Update des Plugins lässt sich dies in der Jeedom-Konfiguration einstellen). Achtung: auf 2 neue TTS pro Tag begrenzt."
+}
